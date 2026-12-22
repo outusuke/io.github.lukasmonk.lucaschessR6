@@ -45,8 +45,8 @@ modules:
       - install -Dm644 io.github.lukasmonk.lucaschessR6.png /app/share/icons/hicolor/64x64/apps/io.github.lukasmonk.lucaschessR6.png
     sources:
       - type: archive
-        url: https://github.com/lukasmonk/lucaschessR6/releases/download/R6.3.0/LucasChessR6_3_0_LINUX_PORTABLE.7z
-        sha256: 8c7e9ca95125cabe55c3526b3d90b1e4617ee26ec8b4e7a9bf44f09788b16070
+        url: https://github.com/lukasmonk/lucaschessR6/releases/download/R6.3.3a/LucasChessR6_3_3_LINUX_PORTABLE.7z
+        sha256: 7eed08d8dd94f98520ef47e4373d7617f8336cddf992403a9b65663f5c410910
       - type: file
         path: lucaschess-wrapper.sh
       - type: file
